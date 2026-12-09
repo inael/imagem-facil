@@ -1,0 +1,71 @@
+import type { Metadata, Viewport } from 'next'
+import './globals.css'
+import Header from '@/components/Header'
+import Footer from '@/components/Footer'
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  themeColor: '#6366f1',
+}
+
+export const metadata: Metadata = {
+  metadataBase: new URL('https://imagem-facil.pages.dev'),
+  title: {
+    default: 'ImagemFacil - Ferramentas de Imagem Online Gratis e Sem Cadastro',
+    template: '%s | ImagemFacil',
+  },
+  description: 'Converta, comprima, redimensione, recorte imagens e gere fotos 3x4 online. 100% gratis, sem cadastro, processamento no navegador.',
+  keywords: ['converter imagem', 'comprimir imagem online', 'redimensionar foto', 'foto 3x4', 'recortar imagem', 'remover fundo', 'converter png jpg', 'compressor de imagem gratis'],
+  robots: 'index, follow, max-image-preview:large, max-snippet:-1',
+  openGraph: {
+    type: 'website',
+    locale: 'pt_BR',
+    siteName: 'ImagemFacil',
+    title: 'ImagemFacil - Ferramentas de Imagem Online Gratis',
+    description: 'Converta, comprima, redimensione e edite imagens direto no navegador. Gratis e sem cadastro.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'ImagemFacil - Ferramentas de Imagem Online Gratis',
+    description: 'Converta, comprima, redimensione e edite imagens direto no navegador.',
+  },
+  alternates: {
+    canonical: 'https://imagem-facil.pages.dev',
+    languages: { 'pt-BR': 'https://imagem-facil.pages.dev' },
+  },
+  other: {
+    'apple-mobile-web-app-capable': 'yes',
+    'apple-mobile-web-app-status-bar-style': 'default',
+    'apple-mobile-web-app-title': 'ImagemFacil',
+  },
+}
+
+const orgJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'ImagemFacil',
+  url: 'https://imagem-facil.pages.dev',
+  description: 'Ferramentas de imagem online gratis e sem cadastro.',
+}
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="pt-BR">
+      <head>
+        <link rel="dns-prefetch" href="//pagead2.googlesyndication.com" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        />
+      </head>
+      <body className="min-h-screen bg-gray-50 font-sans antialiased">
+        <Header />
+        <main>{children}</main>
+        <Footer />
+      </body>
+    </html>
+  )
+}
