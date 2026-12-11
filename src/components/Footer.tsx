@@ -1,16 +1,16 @@
 import Link from 'next/link'
 
 const networkSites = [
-  { name: 'CalculaFacil', url: 'https://calcula-facil-ckd.pages.dev' },
-  { name: 'PDFRapido', url: 'https://pdf-rapido.pages.dev' },
-  { name: 'SaudeFacil', url: 'https://saude-facil.pages.dev' },
-  { name: 'QRFacil', url: 'https://qr-facil-4qf.pages.dev' },
-  { name: 'SenhaSegura', url: 'https://senha-segura.pages.dev' },
-  { name: 'ConverteFacil', url: 'https://converte-facil-cso.pages.dev' },
-  { name: 'TextoFacil', url: 'https://texto-facil-9h3.pages.dev' },
-  { name: 'DataFacil', url: 'https://data-facil.pages.dev' },
-  { name: 'ValidaFacil', url: 'https://valida-facil.pages.dev' },
-  { name: 'CoresFacil', url: 'https://cores-facil.pages.dev' },
+  { name: 'CalculaFacil', url: 'https://calcula.itbooster.com.br' },
+  { name: 'PDFRapido', url: 'https://pdf.itbooster.com.br' },
+  { name: 'SaudeFacil', url: 'https://saude.itbooster.com.br' },
+  { name: 'QRFacil', url: 'https://qr.itbooster.com.br' },
+  { name: 'SenhaSegura', url: 'https://senha.itbooster.com.br' },
+  { name: 'ConverteFacil', url: 'https://converte.itbooster.com.br' },
+  { name: 'TextoFacil', url: 'https://texto.itbooster.com.br' },
+  { name: 'DataFacil', url: 'https://data.itbooster.com.br' },
+  { name: 'ValidaFacil', url: 'https://valida.itbooster.com.br' },
+  { name: 'CoresFacil', url: 'https://cores.itbooster.com.br' },
   { name: 'LegendaFacil', url: 'https://legenda-facil.pages.dev' },
 ]
 
@@ -48,25 +48,25 @@ export default function Footer() {
         <div className="border-t border-gray-700 mt-8 pt-6">
           <p className="text-sm text-gray-500 mb-3">Nossos Sites</p>
           <div className="flex flex-wrap gap-x-4 gap-y-1">
-            <a href="https://calcula-facil-ckd.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">CalculaFacil</a>
-            <a href="https://pdf-rapido.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">PDFRapido</a>
-            <a href="https://saude-facil.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">SaudeFacil</a>
-            <a href="https://qr-facil-4qf.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">QRFacil</a>
-            <a href="https://senha-segura.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">SenhaSegura</a>
-            <a href="https://converte-facil-cso.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">ConverteFacil</a>
-            <a href="https://texto-facil-9h3.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">TextoFacil</a>
-            <a href="https://data-facil.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">DataFacil</a>
-            <a href="https://valida-facil.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">ValidaFacil</a>
-            <a href="https://cores-facil.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">CoresFacil</a>
-            <a href="https://jogos-facil.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">JogosFacil</a>
-            <a href="https://desconto-facil.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">DescontoFacil</a>
-            <a href="https://mapa-facil-bym.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">MapaFacil</a>
-            <a href="https://timer-facil.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">TimerFacil</a>
-            <a href="https://audio-facil.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">AudioFacil</a>
-            <a href="https://curriculo-facil-36r.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">CurriculoFacil</a>
-            <a href="https://sorteio-facil.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">SorteioFacil</a>
-            <a href="https://gerador-facil.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">GeradorFacil</a>
-            <a href="https://nota-facil-6q5.pages.dev" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">NotaFacil</a>
+            <a href="https://calcula.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">CalculaFacil</a>
+            <a href="https://pdf.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">PDFRapido</a>
+            <a href="https://saude.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">SaudeFacil</a>
+            <a href="https://qr.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">QRFacil</a>
+            <a href="https://senha.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">SenhaSegura</a>
+            <a href="https://converte.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">ConverteFacil</a>
+            <a href="https://texto.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">TextoFacil</a>
+            <a href="https://data.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">DataFacil</a>
+            <a href="https://valida.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">ValidaFacil</a>
+            <a href="https://cores.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">CoresFacil</a>
+            <a href="https://jogos.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">JogosFacil</a>
+            <a href="https://desconto.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">DescontoFacil</a>
+            <a href="https://mapa.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">MapaFacil</a>
+            <a href="https://timer.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">TimerFacil</a>
+            <a href="https://audio.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">AudioFacil</a>
+            <a href="https://curriculo.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">CurriculoFacil</a>
+            <a href="https://sorteio.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">SorteioFacil</a>
+            <a href="https://gerador.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">GeradorFacil</a>
+            <a href="https://nota.itbooster.com.br" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">NotaFacil</a>
             <a href="https://legenda-facil-kp2vwf7lg-inaels-projects-f2dcb9b7.vercel.app" target="_blank" rel="noopener" className="text-xs text-gray-500 hover:text-gray-300 transition-colors">LegendaFacil</a>
           
           </div>

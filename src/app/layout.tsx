@@ -10,7 +10,7 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://imagem-facil.pages.dev'),
+  metadataBase: new URL('https://imagem.itbooster.com.br'),
   title: {
     default: 'ImagemFacil - Ferramentas de Imagem Online Gratis e Sem Cadastro',
     template: '%s | ImagemFacil',
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     description: 'Converta, comprima, redimensione e edite imagens direto no navegador.',
   },
   alternates: {
-    canonical: 'https://imagem-facil.pages.dev',
-    languages: { 'pt-BR': 'https://imagem-facil.pages.dev' },
+    canonical: 'https://imagem.itbooster.com.br',
+    languages: { 'pt-BR': 'https://imagem.itbooster.com.br' },
   },
   other: {
     'apple-mobile-web-app-capable': 'yes',
@@ -45,7 +45,7 @@ const orgJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: 'ImagemFacil',
-  url: 'https://imagem-facil.pages.dev',
+  url: 'https://imagem.itbooster.com.br',
   description: 'Ferramentas de imagem online gratis e sem cadastro.',
 }
 
