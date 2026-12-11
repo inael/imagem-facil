@@ -108,6 +108,22 @@ export default function ComprimirArtigoPage() {
           <li><Link href="/conversor">Converter Formato de Imagem</Link></li>
           <li><Link href="/redimensionar">Redimensionar Imagem</Link></li>
         </ul>
+      
+        {/* Ferramentas relacionadas */}
+        <div className="mt-8 p-6 bg-primary-50 rounded-xl border border-primary-200">
+          <h3 className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-3">Explore outras ferramentas gratuitas</h3>
+          <div className="flex flex-wrap gap-2">
+            <a href="https://cores-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              CoresFacil <span className="text-gray-400">- Ferramentas de cores</span>
+            </a>
+            <a href="https://pdf-rapido.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              PDFRapido <span className="text-gray-400">- Converter para PDF</span>
+            </a>
+            <a href="https://qr-facil-4qf.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              QRFacil <span className="text-gray-400">- Gerador de QR Code</span>
+            </a>
+          </div>
+        </div>
       </article>
 
       <MultiAd slot="7043148278" className="mt-8" />
