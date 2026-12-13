@@ -59,23 +59,23 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-rose-50 via-white to-white py-20 md:py-28 px-4">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(244,63,94,0.06),transparent_50%)]" />
-        <div className="relative max-w-4xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 rounded-full bg-rose-50 border border-rose-100 px-4 py-1.5 text-sm font-medium text-rose-700 mb-6">
+      <section className="relative overflow-hidden bg-gradient-to-b from-blue-50/80 via-white to-white py-20 md:py-28 px-4">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(59,130,246,0.06),transparent_50%)]" />
+        <div className="relative max-w-4xl mx-auto text-center animate-fade-in">
+          <div className="inline-flex items-center gap-2 rounded-full bg-blue-50 border border-blue-100 px-4 py-1.5 text-sm font-medium text-blue-700 mb-6">
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
             100% gratuito e sem cadastro
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight tracking-tight mb-6">
             Ferramentas de Imagem
             <br />
-            <span className="bg-gradient-to-r from-rose-600 to-pink-600 bg-clip-text text-transparent">Online e Gratis</span>
+            <span className="text-gradient">Online e Gratis</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto mb-10 leading-relaxed">
             Converta, comprima, redimensione e edite suas imagens direto no navegador. Sem cadastro, sem envio de dados, sem limites.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link href="#ferramentas" className="inline-flex items-center gap-2 bg-gradient-to-r from-rose-600 to-pink-600 text-white font-semibold px-8 py-3.5 rounded-xl shadow-lg shadow-rose-500/25 hover:shadow-xl hover:shadow-rose-500/30 hover:-translate-y-0.5 transition-all">
+            <Link href="#ferramentas" className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-semibold px-8 py-3.5 rounded-xl shadow-lg shadow-blue-500/25 hover:shadow-xl hover:shadow-blue-500/30 hover:-translate-y-0.5 transition-all">
               Ver ferramentas
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" /></svg>
             </Link>
@@ -87,11 +87,11 @@ export default function Home() {
       </section>
 
       {/* Features badges */}
-      <section className="max-w-5xl mx-auto px-4 -mt-6 relative z-10">
+      <section className="max-w-5xl mx-auto px-4 -mt-6 relative z-10 animate-slide-up">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {features.map((f) => (
-            <div key={f.title} className="flex items-start gap-3 bg-white rounded-2xl border border-gray-100 shadow-sm p-5">
-              <div className="flex-shrink-0 w-10 h-10 rounded-xl bg-rose-50 flex items-center justify-center text-rose-600">
+            <div key={f.title} className="flex items-start gap-3 bg-white rounded-2xl border border-gray-100 shadow-sm p-5 card-hover">
+              <div className="flex-shrink-0 w-10 h-10 rounded-xl bg-blue-50 flex items-center justify-center text-blue-600">
                 {f.icon}
               </div>
               <div>
@@ -115,13 +115,13 @@ export default function Home() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {tools.map((t) => (
-            <Link key={t.href} href={t.href} className="group bg-white rounded-2xl border border-gray-100 shadow-sm p-6 hover:shadow-xl hover:border-rose-100 hover:-translate-y-1 transition-all duration-300">
-              <div className="w-12 h-12 rounded-xl bg-rose-50 group-hover:bg-gradient-to-br group-hover:from-rose-500 group-hover:to-pink-600 flex items-center justify-center text-rose-600 group-hover:text-white transition-all duration-300 mb-4">
+            <Link key={t.href} href={t.href} className="group bg-white rounded-2xl border border-gray-100 shadow-sm p-6 card-hover hover:border-blue-100">
+              <div className="w-12 h-12 rounded-xl bg-blue-50 group-hover:bg-gradient-to-br group-hover:from-blue-600 group-hover:to-indigo-600 flex items-center justify-center text-blue-600 group-hover:text-white transition-all duration-300 mb-4">
                 {t.icon}
               </div>
-              <h3 className="text-lg font-semibold text-gray-900 group-hover:text-rose-600 transition-colors">{t.name}</h3>
+              <h3 className="text-lg font-semibold text-gray-900 group-hover:text-blue-600 transition-colors">{t.name}</h3>
               <p className="text-sm text-gray-500 mt-2 leading-relaxed">{t.desc}</p>
-              <span className="inline-flex items-center gap-1 mt-4 text-sm font-medium text-rose-600 group-hover:gap-2 transition-all">
+              <span className="inline-flex items-center gap-1 mt-4 text-sm font-medium text-blue-600 group-hover:gap-2 transition-all">
                 Usar ferramenta
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
               </span>
@@ -148,7 +148,7 @@ export default function Home() {
         <div className="space-y-4">
           {faqItems.map((faq) => (
             <details key={faq.q} className="group bg-white rounded-2xl border border-gray-100 shadow-sm">
-              <summary className="flex items-center justify-between cursor-pointer p-6 text-gray-900 font-medium hover:text-rose-600 transition-colors">
+              <summary className="flex items-center justify-between cursor-pointer p-6 text-gray-900 font-medium hover:text-blue-600 transition-colors">
                 {faq.q}
                 <svg className="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -160,10 +160,10 @@ export default function Home() {
 
       {/* CTA */}
       <section className="max-w-4xl mx-auto px-4 pb-20">
-        <div className="bg-gradient-to-br from-rose-50 to-pink-50 rounded-3xl border border-rose-100 p-10 md:p-14 text-center">
+        <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-3xl border border-blue-100 p-10 md:p-14 text-center">
           <h2 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-4">Pronto para comecar?</h2>
           <p className="text-gray-600 mb-8 max-w-lg mx-auto">Escolha uma ferramenta e comece a editar suas imagens agora. Gratuito, sem cadastro, sem limites.</p>
-          <Link href="#ferramentas" className="inline-flex items-center gap-2 bg-gradient-to-r from-rose-600 to-pink-600 text-white font-semibold px-8 py-3.5 rounded-xl shadow-lg shadow-rose-500/25 hover:shadow-xl hover:-translate-y-0.5 transition-all">
+          <Link href="#ferramentas" className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-semibold px-8 py-3.5 rounded-xl shadow-lg shadow-blue-500/25 hover:shadow-xl hover:-translate-y-0.5 transition-all">
             Ver ferramentas
           </Link>
         </div>
