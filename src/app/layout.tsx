@@ -39,6 +39,7 @@ export const metadata: Metadata = {
     'apple-mobile-web-app-status-bar-style': 'default',
     'apple-mobile-web-app-title': 'ImagemFacil',
   },
+  icons: { icon: '/favicon.svg' },
 }
 
 const orgJsonLd = {
