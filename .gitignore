@@ -14,3 +14,5 @@ out/
 
 .env*
 !.env.example
+
+.vercel
